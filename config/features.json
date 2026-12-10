@@ -1,9 +1,9 @@
 {
   "deleteMenuMessages": true,
   "renderScale": {
-    "summary": 1,
-    "table": 1,
-    "popular": 1
+    "summary": 2,
+    "table": 2,
+    "popular": 2
   },
   "platinumWatcher": {
     "enabled": true,
