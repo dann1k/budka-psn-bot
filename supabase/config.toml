@@ -1,4 +1,4 @@
-project_id = "xaludajhgvsjchotjrhd"
+project_id = "budkapsn"
 
 [functions.telegram-webhook]
 verify_jwt = false
